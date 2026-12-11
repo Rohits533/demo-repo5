@@ -1,0 +1,27 @@
+/* Define global variables */
+:root {
+  --primary-color: #2563eb;
+  --text-dark: #1f2937;
+  --bg-light: #f9fafb;
+}
+
+/* Element selector */
+body {
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Class selector */
+.highlight {
+  color: var(--primary-color);
+  font-weight: bold;
+}
+
+/* ID selector (for unique elements) */
+#main-header {
+  border-bottom: 2px solid #e5e7eb;
+  padding: 1rem 2rem;
+}
